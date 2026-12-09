@@ -4,11 +4,20 @@
 
 ## Why this management pack exists
 
-The native RDS management pack groups multiple event conditions into complex monitors for RD Connection Broker Communication, Connection Request Management and Remote Desktop License Server Availability. Individual event workflows make it easier to tune alert noise, select operationally relevant events and control recovery behaviour.
+Have you ever looked at an RDS alert and wished you could simply switch off one noisy event, without losing the monitoring that actually matters?
+
+The native RDS management pack combines multiple event conditions into three complex monitors: RD Connection Broker Communication, Connection Request Management and Remote Desktop License Server Availability. This pack takes a different approach: one event at a time, so you can decide what deserves an alert and what should affect health.
 
 ## Design and features
 
-Provides 35 event alerting rules and 35 corresponding two-state timed-reset monitors, reusing native RDS discoveries. All 70 are deliberately disabled by default, so importing the pack does not activate additional event monitoring. Rules alert without changing health and suppress duplicates by event ID and logging computer. Monitors change health and reset after 604800 seconds (7 days) by default; a timed reset is not proof of resolution. Enable either the rule or monitor for an event, not both, unless duplicate alerts are intentional. The pack does not automatically disable native Microsoft workflows.
+There are **35 alerting rules and 35 corresponding two-state monitors**, all using the existing RDS role discoveries. All 70 workflows are switched off by default, and that's quite deliberate. The last thing you need after importing a new MP is a flood of alerts you didn't ask for.
+
+| Choose a rule when… | Choose a monitor when… |
+| --- | --- |
+| You want an alert without changing object health. | You want the event to change object health as well as raise an alert. |
+| You want repeat alerts suppressed by event ID and logging computer. | You want health to reset automatically after a configurable interval (7 days by default). |
+
+Pick one approach per event unless you specifically want both. The timed reset isn't a confirmation that the problem has gone away. And nothing in this pack switches off the original Microsoft monitors for you; that decision stays firmly with the administrator.
 
 ## Default monitoring configuration
 
@@ -19,10 +28,16 @@ Provides 35 event alerting rules and 35 corresponding two-state timed-reset moni
 | Discoveries | 0 | 0 |
 
 
-## Installation and configuration
+## Getting started
 
-Install the referenced native RDS MP and confirm the relevant RDS roles are discovered. In Authoring > Management Pack Objects, find the individual rules or monitors; create scoped Enabled overrides. Review original RDS multi-event monitors and only disable them through separate overrides after coverage has been mapped and validated. Adjust TimerWaitInSeconds if needed. Check events, alert severity, suppression and health recovery in a controlled validation environment.
+First, make sure the referenced native RDS MP is installed and the relevant RDS roles have been discovered.
 
+1. In **Authoring > Management Pack Objects**, find the individual rule or monitor for an event you care about.
+2. Create a scoped `Enabled` override for that workflow. Start small and build up the coverage that works for your environment.
+3. For monitors, adjust `TimerWaitInSeconds` if the default seven-day reset isn't right for you.
+4. Check the event filters, severity, alert suppression and health recovery before expanding the scope.
+
+If you're planning to replace one of the original multi-event monitors, map and validate the coverage first, then use separate overrides to disable the original workflow. There's no need to switch everything on at once.
 
 ## Dependencies
 
@@ -246,6 +261,19 @@ Timed health reset does not confirm that the underlying problem is resolved. Do 
 
 ## Upgrades and removal
 
-Keep MP and workflow IDs and the sealing key stable across compatible releases. Back up overrides, confirm dependencies, and validate clean import and in-place upgrade. Removing the MP can remove discovered objects and interrupt monitoring history. Plan a separate migration when moving from unsealed to sealed.
+Before upgrading, back up your overrides, check the dependencies and validate both a clean import and an in-place upgrade. Compatible releases will retain the MP and workflow IDs and sealing key. Bear in mind that removing an MP can remove discovered objects and interrupt monitoring history. If you're moving from an unsealed version to a sealed one, plan that as a separate migration rather than a routine upgrade.
 
 See the [release checklist](RELEASE-CHECKLIST.md) for outstanding validation. No sealed binary or verified compatibility matrix has been published.
+
+## A few things to bear in mind
+
+This is an alternative to selected event monitoring workflows, not a replacement for the entire RDS MP. Disabled workflows do nothing until you enable them, and a timed reset doesn't mean the underlying fault has been fixed.
+
+## A note before you deploy
+
+MicroMagic is a community project, shared in the hope that it makes life a little easier for other SCOM administrators. It is independently developed and is not an official Microsoft product or endorsed or supported by Microsoft.
+
+The software and documentation are provided as-is, without warranties or guarantees of accuracy, reliability, fitness for a particular purpose or uninterrupted operation. Use them at your own risk. Please review the code and configuration, back up your overrides and test in a safe, non-production environment before deploying to production.
+
+To the extent permitted by applicable law, MicroMagic and contributors accept no liability for loss, damage, downtime, missed alerts or other consequences arising from use of, or inability to use, the software or documentation. Nothing in this notice excludes liability that cannot lawfully be excluded. Community support is best-effort; there is no guaranteed response time or commitment to ongoing maintenance.
+
