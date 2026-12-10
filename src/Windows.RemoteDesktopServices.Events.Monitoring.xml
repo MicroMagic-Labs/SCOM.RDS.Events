@@ -2,10 +2,10 @@
 <ManagementPack xmlns:xsd="http://www.w3.org/2001/XMLSchema" SchemaVersion="2.0" ContentReadable="true">
   <Manifest>
     <Identity>
-      <ID>Custom.Windows.RemoteDesktopServices.Monitoring</ID>
+      <ID>Windows.RemoteDesktopServices.Events.Monitoring</ID>
       <Version>1.0.0.0</Version>
     </Identity>
-    <Name>Custom.Windows.RemoteDesktopServices.Monitoring</Name>
+    <Name>Windows.RemoteDesktopServices.Events.Monitoring</Name>
     <References><Reference Alias="Windows">
         <ID>Microsoft.Windows.Library</ID>
         <Version>6.1.7221.0</Version>
@@ -3831,8 +3831,8 @@
   <LanguagePacks>
     <LanguagePack ID="ENU" IsDefault="true">
       <DisplayStrings>
-        <DisplayString ElementID="Custom.Windows.RemoteDesktopServices.Monitoring">
-          <Name>Remote Desktop Services Monitoring</Name>
+        <DisplayString ElementID="Windows.RemoteDesktopServices.Events.Monitoring">
+          <Name>Remote Desktop Services Event Monitoring</Name>
           <Description>Individual opt-in event alert rules and timed-reset availability monitors for Microsoft Remote Desktop Services. Original Microsoft workflows are unchanged.</Description>
         </DisplayString>
         <DisplayString ElementID="Custom.Windows.RemoteDesktopServices.Monitoring.SingleEventTimedReset.MonitorType">

@@ -49,7 +49,7 @@ The [administration guide](docs/Administration-Guide.md) has the full list of de
 
 ## Source and releases
 
-- [Management pack XML](src/Custom.Windows.RemoteDesktopServices.Monitoring.xml) — development source, not a sealed release.
+- [Management pack XML](src/Windows.RemoteDesktopServices.Events.Monitoring.xml) — development source, not a sealed release.
 - [Release checklist](docs/RELEASE-CHECKLIST.md) — validation requirements.
 - [Releases](https://github.com/MicroMagic-Labs/SCOM.RDS.Events/releases) — no published sealed release yet.
 
