@@ -6,7 +6,7 @@
 
 Independent community management pack for System Center Operations Manager (SCOM).
 
-**Status:** pre-release development · **Source version:** 1.0.0.0
+**Status:** community preview · **Source version:** 1.0.0.0
 
 ## Why this management pack exists
 
@@ -50,10 +50,9 @@ The [administration guide](docs/Administration-Guide.md) has the full list of de
 ## Source and releases
 
 - [Management pack XML](src/Windows.RemoteDesktopServices.Events.Monitoring.xml) — development source, not a sealed release.
-- [Release checklist](docs/RELEASE-CHECKLIST.md) — validation requirements.
-- [Releases](https://github.com/MicroMagic-Labs/SCOM.RDS.Events/releases) — no published sealed release yet.
+- [Releases](https://github.com/MicroMagic-Labs/SCOM.RDS.Events/releases) — sealed community preview downloads and SHA-256 checksums.
 
-The plan is to distribute sealed management packs, with your own settings kept in separate unsealed override MPs. For now, this is development source: compatibility and upgrade checks are still outstanding, and there is no supported production release.
+Obtain the prerequisites listed in the administration guide from their original publishers. The preview ZIP contains the sealed MicroMagic pack, its guide, release notes, MIT licence and checksums. Test the preview in a development management group before rolling it out.
 
 ## Limitations
 
@@ -62,10 +61,6 @@ This is an alternative to selected event monitoring workflows, not a replacement
 ## Feedback
 
 Found a bug, spotted something that could be better, or have an idea for a useful addition? We'd love to hear from you. Open a GitHub issue with the MP version, SCOM version and update rollup, target OS, effective workflow configuration, and what you expected versus what actually happened. Please sanitise diagnostics before sharing them and leave out identifying information and secrets.
-
-## Support MicroMagic
-
-If you've found any of the MicroMagic management packs useful and would like to support their continued development, you're more than welcome to [buy me a coffee (or a beer)](https://buymeacoffee.com/micromagic).
 
 ## Disclaimer
 
@@ -81,7 +76,7 @@ If you've found any of the MicroMagic management packs useful and would like to 
 
 ## Licence
 
-The [MIT licence](LICENSE) is selected for MicroMagic-authored software and accompanying documentation. Public distribution remains subject to confirmation of the rights to distribute all included material. Microsoft management packs, tools and other third-party material remain subject to their respective licence terms and are not relicensed by MicroMagic.
+The [MIT licence](LICENSE) covers MicroMagic-authored software and accompanying documentation. Obtain Microsoft management packs and other prerequisites separately under the terms of their original publishers.
 
 ---
 

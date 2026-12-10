@@ -1,6 +1,6 @@
 # Remote Desktop Services Monitoring — administration guide
 
-**MicroMagic | Source version 1.0.0.0 | Pre-release**
+**MicroMagic | Source version 1.0.0.0 | Community preview**
 
 ## Why this management pack exists
 
