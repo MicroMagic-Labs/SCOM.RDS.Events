@@ -1,10 +1,10 @@
 <p align="center"><img src="assets/micromagic-logo.webp" width="192" alt="MicroMagic logo"></p>
 
-# MicroMagic | Remote Desktop Services Monitoring
+# MicroMagic | SCOM Remote Desktop Services (RDS) Event Management Pack
 
 > **Smarter monitoring. Less noise. More control.**
 
-Independent community management pack for System Center Operations Manager (SCOM).
+Free, open-source Remote Desktop Services (RDS) event monitoring for Microsoft System Center Operations Manager (SCOM). Select individual event alerts and health monitors for RD Session Host, RD Connection Broker and RD Licensing, rather than relying solely on combined event monitors.
 
 **Status:** community preview · **Source version:** 1.0.0.0
 
