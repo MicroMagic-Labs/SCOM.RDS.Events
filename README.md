@@ -4,11 +4,11 @@
 
 > **Smarter monitoring. Less noise. More control.**
 
-Free, open-source Remote Desktop Services (RDS) event monitoring for Microsoft System Center Operations Manager (SCOM). Select individual event alerts and health monitors for RD Session Host, RD Connection Broker and RD Licensing, rather than relying solely on combined event monitors.
+Free Remote Desktop Services (RDS) event monitoring for Microsoft System Center Operations Manager (SCOM). Select individual event alerts and health monitors for RD Session Host, RD Connection Broker and RD Licensing, rather than relying solely on combined event monitors.
 
 **[⬇ Download the sealed management pack and PDF guide (ZIP)](https://github.com/MicroMagic-Labs/SCOM.RDS.Events/releases/download/v1.0.0.0-preview/Windows.RemoteDesktopServices.Events.Monitoring-1.0.0.0-community-preview.zip)**
 
-**Status:** community preview · **Source version:** 1.0.0.0
+**Status:** community preview · **Release version:** 1.0.0.0
 
 ## Why this management pack exists
 
@@ -29,7 +29,7 @@ Pick one approach per event unless you specifically want both. The timed reset i
 
 ## Default monitoring configuration
 
-| Workflow type | Total | Enabled in source |
+| Workflow type | Total | Enabled by default |
 | --- | --- | --- |
 | Rules | 35 | 0 |
 | Unit monitors | 35 | 0 |
@@ -47,11 +47,10 @@ First, make sure the referenced native RDS MP is installed and the relevant RDS 
 
 If you're planning to replace one of the original multi-event monitors, map and validate the coverage first, then use separate overrides to disable the original workflow. There's no need to switch everything on at once.
 
-See the [administration guide (PDF)](docs/MicroMagic_RDS_Events_1.0.0.0.pdf) for setup instructions and monitoring details.
+See the [administration guide (PDF)](MicroMagic_RDS_Events_1.0.0.0.pdf) for setup instructions and monitoring details.
 
-## Source and releases
+## Downloads and releases
 
-- [Management pack XML](src/Windows.RemoteDesktopServices.Events.Monitoring.xml) — development source, not a sealed release.
 - [Releases](https://github.com/MicroMagic-Labs/SCOM.RDS.Events/releases) — sealed community preview downloads and SHA-256 checksums.
 
 Obtain the prerequisites listed in the administration guide from their original publishers. The preview ZIP contains the sealed MicroMagic pack, its guide, release notes, MIT licence and checksums. Test the preview in a development management group before rolling it out.
