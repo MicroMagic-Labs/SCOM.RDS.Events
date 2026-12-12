@@ -6,6 +6,8 @@
 
 Free, open-source Remote Desktop Services (RDS) event monitoring for Microsoft System Center Operations Manager (SCOM). Select individual event alerts and health monitors for RD Session Host, RD Connection Broker and RD Licensing, rather than relying solely on combined event monitors.
 
+**[⬇ Download the sealed management pack and PDF guide (ZIP)](https://github.com/MicroMagic-Labs/SCOM.RDS.Events/releases/download/v1.0.0.0-preview/Windows.RemoteDesktopServices.Events.Monitoring-1.0.0.0-community-preview.zip)**
+
 **Status:** community preview · **Source version:** 1.0.0.0
 
 ## Why this management pack exists
