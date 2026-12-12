@@ -8,6 +8,8 @@ Free Remote Desktop Services (RDS) event monitoring for Microsoft System Center 
 
 **[⬇ Download the sealed management pack and PDF guide (ZIP)](https://github.com/MicroMagic-Labs/SCOM.RDS.Events/releases/download/v1.0.0.0-preview/Windows.RemoteDesktopServices.Events.Monitoring-1.0.0.0-community-preview.zip)**
 
+[Download the sealed management pack only (.mp)](https://raw.githubusercontent.com/MicroMagic-Labs/SCOM.RDS.Events/main/Windows.RemoteDesktopServices.Events.Monitoring.mp)
+
 **Status:** community preview · **Release version:** 1.0.0.0
 
 ## Why this management pack exists
