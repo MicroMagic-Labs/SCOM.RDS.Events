@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/micromagic-logo.webp" width="192" alt="MicroMagic logo"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/MicroMagic-Labs/SCOM.RDS.Events/3b022df51542984658e7d524d147d0302a23bcba/assets/micromagic-logo.webp" width="192" alt="MicroMagic logo"></p>
 
 # MicroMagic | SCOM Remote Desktop Services (RDS) Event Management Pack
 
@@ -47,7 +47,7 @@ First, make sure the referenced native RDS MP is installed and the relevant RDS 
 
 If you're planning to replace one of the original multi-event monitors, map and validate the coverage first, then use separate overrides to disable the original workflow. There's no need to switch everything on at once.
 
-The [administration guide](docs/Administration-Guide.md) has the full list of dependencies, workflows, defaults, overrides, tasks and views, along with the finer technical details.
+See the [administration guide (PDF)](docs/MicroMagic_RDS_Events_1.0.0.0.pdf) for setup instructions and monitoring details.
 
 ## Source and releases
 
@@ -78,14 +78,35 @@ Found a bug, spotted something that could be better, or have an idea for a usefu
 
 ## Licence
 
-The [MIT licence](LICENSE) covers MicroMagic-authored software and accompanying documentation. Obtain Microsoft management packs and other prerequisites separately under the terms of their original publishers.
+The MIT licence covers MicroMagic-authored software and accompanying documentation. Obtain Microsoft management packs and other prerequisites separately under the terms of their original publishers.
+
+<details>
+<summary>MIT licence terms</summary>
+
+MIT License
+
+Copyright (c) 2026 MicroMagic
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+</details>
 
 ---
 
 **MicroMagic** · Independently developed community software; not an official Microsoft product.
-
-<!-- micromagic-illustrated-guide -->
-## Illustrated administration guide
-
-- [PDF guide](docs/MicroMagic_RDS_Events_1.0.0.0.pdf)
-- [Editable Word guide](docs/MicroMagic_RDS_Events_1.0.0.0.docx)
