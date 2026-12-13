@@ -6,11 +6,11 @@
 
 Free Remote Desktop Services (RDS) event monitoring for Microsoft System Center Operations Manager (SCOM). Select individual event alerts and health monitors for RD Session Host, RD Connection Broker and RD Licensing, rather than relying solely on combined event monitors.
 
-**[⬇ Download the sealed management pack and PDF guide (ZIP)](https://github.com/MicroMagic-Labs/SCOM.RDS.Events/releases/download/v1.0.0.0-preview/Windows.RemoteDesktopServices.Events.Monitoring-1.0.0.0-community-preview.zip)**
+**[⬇ Download the sealed management pack and PDF guide (ZIP)](https://github.com/MicroMagic-Labs/SCOM.RDS.Events/releases/download/v1.0.0.0/Windows.RemoteDesktopServices.Events.Monitoring-1.0.0.0.zip)**
 
 [Download the sealed management pack only (.mp)](https://raw.githubusercontent.com/MicroMagic-Labs/SCOM.RDS.Events/main/Windows.RemoteDesktopServices.Events.Monitoring.mp)
 
-**Status:** community preview · **Release version:** 1.0.0.0
+**Release version:** 1.0.0.0
 
 ## Why this management pack exists
 
@@ -28,6 +28,13 @@ There are **35 alerting rules and 35 corresponding two-state monitors**, all usi
 | You want repeat alerts suppressed by event ID and logging computer. | You want health to reset automatically after a configurable interval (7 days by default). |
 
 Pick one approach per event unless you specifically want both. The timed reset isn't a confirmation that the problem has gone away. And nothing in this pack switches off the original Microsoft monitors for you; that decision stays firmly with the administrator.
+
+## Changelog
+
+| Version | Date | Change type | What changed |
+| --- | --- | --- | --- |
+| 1.0.0.0 | 10 Dec 2026 | First sealed release | Standardised the pack identity and kept the original workflow IDs. All rules and monitors ship disabled so administrators can enable individual events. |
+| 1.0.0.0 | 9 Dec 2026 | Initial source | Defined 35 alert rules and 35 timed-reset monitors for RD Session Host, RD Connection Broker and RD Licensing events. |
 
 ## Default monitoring configuration
 
@@ -53,9 +60,9 @@ See the [administration guide (PDF)](MicroMagic_RDS_Events_1.0.0.0.pdf) for setu
 
 ## Downloads and releases
 
-- [Releases](https://github.com/MicroMagic-Labs/SCOM.RDS.Events/releases) — sealed community preview downloads and SHA-256 checksums.
+- [Releases](https://github.com/MicroMagic-Labs/SCOM.RDS.Events/releases) — sealed management packs and SHA-256 checksums.
 
-Obtain the prerequisites listed in the administration guide from their original publishers. The preview ZIP contains the sealed MicroMagic pack, its guide, release notes, MIT licence and checksums. Test the preview in a development management group before rolling it out.
+Obtain the prerequisites listed in the administration guide from their original publishers. The release ZIP contains the sealed MicroMagic pack, its guide, release notes, MIT licence and checksums. Test the pack in a development management group before rolling it out.
 
 ## Limitations
 
